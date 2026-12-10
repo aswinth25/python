@@ -1,0 +1,6 @@
+elements = (20,30,40,60,55,33,97,23)
+print("elements [1:5]",elements [1:5])
+print("elements  [1:5:2]",elements  [1:5:2])
+print("elements [::-1]",elements [::-1])
+print("elements[-6:-4]",elements[-6:-4])
+print("elements[-1::-1]",elements[-1::-1])
